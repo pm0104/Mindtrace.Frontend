@@ -1,16 +1,46 @@
-# React + Vite
+# 🧠 MindTrace - Mental Health Tracking Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack application for tracking mood, habits, and mental health patterns with ML-powered insights.
 
-Currently, two official plugins are available:
+## 📁 Project Structure
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```
+Mindtrace/
+├── Backend/           # FastAPI backend
+│   ├── routes/        # API endpoints (auth, mood, habits, predict)
+│   ├── ml/            # Machine learning models
+│   ├── main.py        # FastAPI app setup
+│   ├── database.py    # SQLAlchemy configuration
+│   ├── models.py      # Database models
+│   └── schemas.py     # Pydantic schemas
+├── frontend/          # React + Vite frontend
+│   ├── src/
+│   │   ├── pages/     # Dashboard, Login, MoodCheckin, etc.
+│   │   ├── components/# UI components
+│   │   ├── api/       # API client
+│   │   └── hooks/     # Custom React hooks
+│   └── package.json
+├── ml/                # Standalone ML module
+│   ├── train.py       # Training script
+│   ├── predict.py     # Prediction script
+│   └── models/        # Trained models directory
+└── .env               # Environment variables
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+## 📊 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Mood Tracking** - Log and visualize daily mood patterns
+- **Habit Logging** - Track habits and their correlation with mood
+- **Analytics Dashboard** - View insights and trends
+- **ML Predictions** - AI-powered mood and habit predictions
+- **User Authentication** - Secure login system
+
+## 🛠️ Tech Stack
+
+- **Backend:** FastAPI, SQLAlchemy, SQLite/PostgreSQL
+- **Frontend:** React, Vite, Axios, Recharts
+- **ML:** Python, scikit-learn/TensorFlow (configured in `ml/`)
+- **Database:** SQLite (dev) / PostgreSQL (prod)
+
+
